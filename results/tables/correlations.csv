@@ -1,0 +1,5 @@
+pair,n,pearson_r,pearson_p,spearman_rho,spearman_p,pearson_p_holm,spearman_p_holm
+trust ~ informative,152,0.0368,0.6527,0.0676,0.4078,1.0000,1.0000
+trust ~ future_use,152,0.0810,0.3214,0.0626,0.4436,0.9641,1.0000
+health_engagement ~ future_use,152,-0.0410,0.6162,-0.0101,0.9014,1.0000,1.0000
+informative ~ future_use,152,0.2894,0.0003,0.2462,0.0022,0.0012,0.0089

@@ -1,0 +1,3 @@
+outcome,factor,groups,F,p,eta_squared,kruskal_H,kruskal_p
+trust,age_group,18-24 (n=28); 25-34 (n=69); 35-44 (n=24); 45-54 (n=16); 55-64 (n=10); 65 or above (n=5),1.0379,0.3977,0.0343,4.8376,0.4360
+trust,education,High school or less (n=23); Bachelor's degree (n=57); Master's degree or higher (n=72),3.1834,0.0443,0.0410,5.4428,0.0658

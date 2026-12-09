@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Digital health content in entertainment media: survey analysis"
+authors:
+  - family-names: Rana
+    given-names: Mayank
+    affiliation: "Deggendorf Institute of Technology"
+version: 0.1.0
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/Mayankrana10/digital-health-media-survey"
+keywords:
+  - digital health
+  - health communication
+  - entertainment media
+  - survey research
+  - reproducible research

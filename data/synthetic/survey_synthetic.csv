@@ -1,0 +1,153 @@
+respondent_id,age_group,gender,education,area,watch_hours,social_media_freq,health_engagement,health_recall,dh_encountered,dh_frequency,dh_prominence,dh_quality,credible,informative,understanding,engaging,trust,balanced,sought_info,used_service,future_use,awareness,discuss_provider,media__television_shows,media__streaming_services,media__movies,media__social_media_platforms,dh_platform__television_shows,dh_platform__streaming_series,dh_platform__movies,dh_platform__social_media_posts,dh_platform__online_documentaries
+S001,35-44,Female,Master's degree or higher,Suburban,10-20 hours,5,5,Often,Yes,3,2,3,3,4,5,4,2,4,No,No,5,5,5,0,0,1,1,0.0,0.0,0.0,1.0,0.0
+S002,25-34,Female,Bachelor's degree,Suburban,Less than 5 hours,4,4,Rarely,Yes,3,3,3,2,2,3,2,2,2,No,Yes,4,4,5,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S003,25-34,Female,Master's degree or higher,Urban,10-20 hours,5,2,Sometimes,No,3,2,4,4,3,3,4,4,5,Maybe,No,2,2,3,0,1,0,1,,,,,
+S004,25-34,Female,Master's degree or higher,Suburban,5-10 hours,2,3,Often,Yes,3,2,4,3,3,4,2,2,4,No,No,3,4,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S005,65 or above,Male,High school or less,Urban,10-20 hours,5,4,Always,Yes,3,4,4,4,4,4,4,3,3,Yes,Yes,5,4,5,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S006,55-64,Female,Master's degree or higher,Urban,5-10 hours,4,3,Rarely,Yes,3,2,4,3,3,4,3,4,2,No,No,3,2,1,0,0,1,1,0.0,1.0,0.0,0.0,0.0
+S007,18-24,Female,High school or less,Suburban,10-20 hours,5,2,Often,No,3,2,2,2,4,4,3,2,1,No,No,3,4,4,0,1,0,1,,,,,
+S008,35-44,Male,High school or less,Suburban,More than 20 hours,5,3,Sometimes,Yes,2,2,3,3,4,4,3,3,3,No,No,3,3,3,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S009,25-34,Male,Master's degree or higher,Urban,10-20 hours,3,5,Often,Yes,3,3,4,3,1,3,2,2,2,No,No,4,5,4,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S010,25-34,Male,High school or less,Rural,5-10 hours,3,3,Rarely,Yes,4,,3,3,4,5,3,2,2,Yes,No,2,3,3,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S011,25-34,Female,Master's degree or higher,Urban,Less than 5 hours,4,4,Sometimes,Yes,2,3,4,3,3,4,4,2,1,No,No,3,4,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S012,25-34,Female,Master's degree or higher,Urban,10-20 hours,5,3,Often,Maybe,4,4,4,3,4,4,4,3,2,Yes,Yes,5,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S013,55-64,Male,Master's degree or higher,Urban,5-10 hours,4,2,Rarely,Maybe,2,2,3,3,4,4,3,3,2,Yes,No,4,4,5,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S014,35-44,Female,Master's degree or higher,Urban,Less than 5 hours,4,3,Sometimes,Yes,2,2,3,3,3,3,4,2,3,No,No,3,3,5,0,1,0,1,1.0,0.0,0.0,1.0,1.0
+S015,55-64,Male,Master's degree or higher,Urban,10-20 hours,5,3,Rarely,Maybe,2,3,3,4,2,4,4,3,3,No,No,3,5,5,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S016,25-34,Female,Master's degree or higher,Suburban,More than 20 hours,3,3,Often,Maybe,2,3,3,3,4,3,1,3,2,No,No,3,1,3,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S017,45-54,Male,Master's degree or higher,Suburban,More than 20 hours,3,2,Sometimes,Yes,3,3,1,1,3,3,1,2,4,No,No,4,4,3,0,1,1,1,0.0,1.0,0.0,1.0,0.0
+S018,35-44,Female,Master's degree or higher,Rural,More than 20 hours,3,4,Sometimes,Maybe,3,2,3,3,3,3,4,2,3,Yes,No,3,4,4,1,1,0,0,0.0,1.0,0.0,0.0,1.0
+S019,18-24,Male,Master's degree or higher,Urban,Less than 5 hours,3,2,Rarely,Yes,3,2,3,3,3,4,4,2,1,No,No,3,4,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S020,25-34,Male,High school or less,Suburban,10-20 hours,3,3,Sometimes,Maybe,3,2,4,3,4,4,4,2,3,No,No,4,4,4,0,0,1,1,0.0,0.0,1.0,1.0,1.0
+S021,25-34,Female,High school or less,Suburban,5-10 hours,3,2,Sometimes,Yes,2,2,3,3,4,4,4,2,2,No,Yes,4,4,3,0,1,1,1,1.0,0.0,0.0,1.0,0.0
+S022,18-24,Male,Bachelor's degree,Urban,5-10 hours,4,3,Sometimes,Yes,2,3,3,2,4,3,3,2,2,No,No,4,4,4,0,0,0,1,0.0,1.0,0.0,1.0,0.0
+S023,55-64,Male,Master's degree or higher,Urban,5-10 hours,1,2,Rarely,Yes,3,4,3,2,4,3,4,2,2,No,Maybe,5,5,5,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S024,25-34,Male,Master's degree or higher,Urban,Less than 5 hours,3,2,Rarely,Maybe,3,3,3,2,3,3,3,2,3,Yes,Maybe,3,3,1,0,1,0,0,0.0,1.0,0.0,0.0,0.0
+S025,35-44,Male,Master's degree or higher,Suburban,5-10 hours,3,2,Often,Maybe,2,3,3,3,3,3,4,3,3,No,No,4,5,4,0,1,0,1,0.0,0.0,1.0,1.0,0.0
+S026,45-54,Male,Bachelor's degree,Urban,5-10 hours,5,4,Sometimes,Maybe,2,2,3,3,3,4,4,4,1,Yes,Maybe,5,4,5,0,1,0,1,,,,,
+S027,25-34,Female,Bachelor's degree,Urban,5-10 hours,4,4,Sometimes,Yes,4,3,3,3,3,3,3,2,3,No,No,4,4,3,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S028,55-64,Male,Bachelor's degree,Urban,10-20 hours,5,3,Often,Yes,3,3,4,3,3,4,2,1,2,No,No,3,2,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S029,25-34,Female,Master's degree or higher,Urban,10-20 hours,5,3,Rarely,Maybe,3,4,3,3,4,3,4,2,3,Maybe,No,3,3,2,0,0,1,1,0.0,0.0,0.0,1.0,0.0
+S030,55-64,Female,Master's degree or higher,Suburban,10-20 hours,3,4,Sometimes,Yes,4,3,2,2,4,4,3,3,2,No,No,3,2,3,0,1,0,0,0.0,0.0,0.0,1.0,0.0
+S031,55-64,Male,Bachelor's degree,Urban,10-20 hours,2,3,Often,Maybe,3,2,4,2,4,3,3,2,2,No,No,4,4,3,0,1,1,1,0.0,0.0,0.0,1.0,1.0
+S032,25-34,Female,Bachelor's degree,Urban,10-20 hours,5,3,Sometimes,Yes,3,1,2,3,4,2,4,2,3,Yes,Yes,4,2,5,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S033,35-44,Male,Bachelor's degree,Suburban,5-10 hours,3,4,Often,Yes,3,3,3,2,3,3,2,4,2,Maybe,Yes,4,3,2,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S034,25-34,Male,High school or less,Urban,10-20 hours,3,4,Sometimes,Yes,3,3,3,3,4,4,5,2,3,Maybe,No,3,4,4,0,0,0,1,0.0,0.0,0.0,1.0,1.0
+S035,25-34,Female,Bachelor's degree,Urban,More than 20 hours,3,3,Sometimes,Maybe,3,3,3,3,4,4,3,2,2,No,Yes,4,4,3,1,1,0,1,0.0,0.0,0.0,1.0,1.0
+S036,25-34,Female,High school or less,Urban,More than 20 hours,4,4,Sometimes,No,3,2,3,3,4,4,3,2,3,No,Maybe,4,5,4,0,1,1,1,,,,,
+S037,25-34,Male,High school or less,Suburban,10-20 hours,3,4,Always,Yes,3,3,2,2,3,3,3,3,2,Maybe,No,4,4,4,0,0,1,1,0.0,0.0,0.0,1.0,1.0
+S038,45-54,Female,Bachelor's degree,Urban,5-10 hours,2,3,Sometimes,No,3,4,2,2,2,3,5,3,3,No,Yes,2,4,4,0,1,1,1,,,,,
+S039,18-24,Male,Bachelor's degree,Suburban,Less than 5 hours,5,3,Rarely,Yes,3,3,3,3,3,4,4,3,2,Yes,Maybe,4,4,4,1,1,1,1,0.0,0.0,0.0,1.0,0.0
+S040,18-24,Male,Master's degree or higher,Urban,5-10 hours,2,3,Rarely,Yes,3,,1,2,3,4,4,2,2,No,No,2,3,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S041,65 or above,Male,High school or less,Suburban,10-20 hours,2,3,Rarely,Maybe,4,3,3,3,3,4,3,4,3,Yes,No,3,3,4,0,1,0,1,0.0,0.0,0.0,1.0,1.0
+S042,25-34,Female,High school or less,Urban,10-20 hours,3,5,Often,No,3,2,3,3,4,4,3,2,3,Yes,No,3,2,3,0,1,0,1,,,,,
+S043,35-44,Female,Bachelor's degree,Urban,10-20 hours,2,3,Sometimes,No,4,4,3,2,4,4,3,3,2,No,No,4,4,5,0,1,1,1,,,,,
+S044,18-24,Male,Bachelor's degree,Rural,10-20 hours,4,3,Sometimes,Maybe,3,3,4,3,4,3,3,3,2,Yes,No,4,3,5,0,1,1,0,0.0,0.0,0.0,1.0,0.0
+S045,35-44,Female,Master's degree or higher,Suburban,Less than 5 hours,4,4,Sometimes,Maybe,3,3,3,4,3,4,4,3,3,Yes,Yes,4,3,5,0,1,1,1,1.0,0.0,0.0,1.0,0.0
+S046,25-34,Male,Master's degree or higher,Suburban,More than 20 hours,4,4,Often,Yes,3,3,2,4,4,5,4,3,3,Yes,Yes,5,5,5,1,1,1,0,0.0,0.0,1.0,1.0,0.0
+S047,18-24,Male,Master's degree or higher,Urban,5-10 hours,2,2,Rarely,Yes,3,2,4,2,3,1,3,2,2,No,Yes,3,4,3,0,0,0,1,0.0,1.0,0.0,1.0,0.0
+S048,18-24,Male,Master's degree or higher,Urban,5-10 hours,4,3,Often,Yes,4,5,4,4,4,5,4,3,4,No,No,4,5,3,0,1,0,1,0.0,1.0,0.0,0.0,1.0
+S049,18-24,Female,Master's degree or higher,Urban,10-20 hours,3,4,Sometimes,Yes,3,3,3,3,3,3,4,2,2,No,No,3,4,3,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S050,25-34,Male,Bachelor's degree,Suburban,10-20 hours,4,3,Sometimes,Yes,3,2,2,3,4,4,4,3,3,Yes,No,4,3,4,0,1,0,1,0.0,0.0,0.0,1.0,1.0
+S051,25-34,Female,Master's degree or higher,Suburban,10-20 hours,5,2,Sometimes,No,2,3,3,3,4,3,5,3,3,No,No,4,3,3,0,1,0,0,,,,,
+S052,18-24,Male,Bachelor's degree,Suburban,10-20 hours,5,3,Sometimes,No,2,2,3,3,2,2,4,3,3,No,No,1,2,4,0,1,1,1,,,,,
+S053,25-34,Male,Master's degree or higher,Urban,Less than 5 hours,4,3,Sometimes,Yes,4,2,3,3,4,4,4,3,3,No,No,4,3,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S054,25-34,Male,High school or less,Urban,10-20 hours,5,2,Sometimes,Yes,3,3,4,3,3,3,4,2,2,No,No,4,5,4,1,1,0,1,1.0,1.0,0.0,0.0,0.0
+S055,25-34,Female,Bachelor's degree,Urban,5-10 hours,4,3,Rarely,Yes,3,4,4,3,3,3,4,4,3,Yes,Yes,2,3,2,0,1,0,1,0.0,1.0,0.0,0.0,0.0
+S056,35-44,Female,Master's degree or higher,Urban,10-20 hours,4,3,Sometimes,Yes,4,4,3,4,3,4,4,4,3,No,No,4,4,4,0,0,0,1,1.0,1.0,0.0,0.0,0.0
+S057,35-44,Male,Bachelor's degree,Suburban,10-20 hours,2,3,Often,Yes,3,4,4,3,4,4,4,2,2,No,No,4,3,5,0,1,1,0,0.0,0.0,0.0,1.0,0.0
+S058,25-34,Female,Bachelor's degree,Suburban,5-10 hours,5,3,Rarely,Yes,3,,4,3,4,4,2,4,3,No,Yes,3,4,3,0,1,0,1,0.0,0.0,0.0,1.0,1.0
+S059,25-34,Male,Bachelor's degree,Suburban,10-20 hours,5,3,Sometimes,Maybe,3,3,3,4,3,3,4,4,4,No,No,3,3,4,1,1,1,1,0.0,0.0,0.0,1.0,0.0
+S060,65 or above,Male,Master's degree or higher,Urban,More than 20 hours,3,3,Often,Yes,3,2,3,2,3,3,4,2,2,No,No,1,3,3,1,1,0,1,0.0,0.0,0.0,1.0,0.0
+S061,25-34,Female,Bachelor's degree,Rural,5-10 hours,4,3,Often,Yes,3,2,2,2,2,3,5,2,3,Yes,No,3,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S062,45-54,Male,Master's degree or higher,Urban,5-10 hours,4,2,Sometimes,Yes,3,3,4,2,4,5,3,2,3,No,No,3,4,3,0,1,0,1,0.0,0.0,1.0,1.0,1.0
+S063,35-44,Female,Master's degree or higher,Urban,5-10 hours,3,3,Sometimes,Maybe,1,3,2,2,4,4,3,4,3,No,No,4,3,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S064,25-34,Female,Master's degree or higher,Urban,5-10 hours,4,3,Sometimes,Yes,4,3,3,3,4,3,3,3,2,Yes,No,4,4,3,0,1,0,1,1.0,0.0,0.0,1.0,1.0
+S065,65 or above,Female,Bachelor's degree,Urban,10-20 hours,5,2,Rarely,No,2,3,2,2,2,2,3,1,2,No,No,3,3,3,0,1,0,1,,,,,
+S066,18-24,Female,High school or less,Urban,10-20 hours,3,4,Often,Maybe,3,3,4,3,4,3,4,2,2,No,No,2,3,4,1,1,0,1,0.0,0.0,0.0,1.0,0.0
+S067,25-34,Male,Bachelor's degree,Urban,Less than 5 hours,3,5,Often,Maybe,3,4,4,2,3,4,3,2,2,Yes,No,1,2,1,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S068,25-34,Male,Master's degree or higher,Suburban,Less than 5 hours,5,2,Sometimes,Yes,3,2,2,3,4,4,3,2,3,No,No,3,2,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S069,25-34,Female,Bachelor's degree,Suburban,Less than 5 hours,4,3,Rarely,Yes,3,4,4,2,2,4,4,1,1,No,No,1,4,4,0,0,1,1,0.0,1.0,0.0,0.0,0.0
+S070,25-34,Female,Master's degree or higher,Urban,10-20 hours,2,4,Often,Maybe,3,3,4,3,4,4,3,3,2,No,No,3,4,2,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S071,65 or above,Male,Bachelor's degree,Urban,Less than 5 hours,1,3,Often,Yes,3,3,4,3,3,4,3,2,2,No,No,3,4,5,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S072,45-54,Male,Bachelor's degree,Urban,10-20 hours,3,3,Never,Yes,2,3,2,3,4,5,4,4,3,No,No,3,4,4,1,1,0,1,1.0,1.0,0.0,0.0,0.0
+S073,18-24,Male,Master's degree or higher,Suburban,More than 20 hours,5,3,Sometimes,Yes,3,2,1,2,4,4,5,4,4,No,No,3,1,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S074,45-54,Male,Bachelor's degree,Urban,10-20 hours,4,3,Sometimes,Maybe,1,1,2,1,3,2,4,2,2,No,Yes,3,4,3,0,0,0,1,1.0,1.0,0.0,1.0,0.0
+S075,18-24,Female,Master's degree or higher,Urban,Less than 5 hours,3,3,Sometimes,No,2,3,4,3,2,2,5,4,3,Yes,No,4,4,5,0,1,0,1,,,,,
+S076,25-34,Male,Master's degree or higher,Urban,10-20 hours,5,3,Sometimes,Yes,3,3,2,2,4,4,2,2,3,No,No,4,5,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S077,35-44,Male,Bachelor's degree,Urban,More than 20 hours,4,2,Sometimes,No,3,3,3,3,2,3,4,4,2,No,No,2,3,4,0,1,0,1,,,,,
+S078,18-24,Male,Master's degree or higher,Suburban,5-10 hours,3,4,Sometimes,Yes,2,2,4,3,4,4,3,4,3,Yes,Yes,4,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S079,45-54,Male,Bachelor's degree,Urban,5-10 hours,3,4,Always,Yes,2,3,2,2,4,4,3,3,3,Yes,Maybe,3,4,4,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S080,25-34,Female,Master's degree or higher,Urban,More than 20 hours,5,3,Often,No,3,3,2,3,3,4,3,2,4,No,Yes,4,4,4,0,1,1,1,,,,,
+S081,35-44,Female,Master's degree or higher,Urban,Less than 5 hours,4,2,Sometimes,Yes,3,3,4,3,4,4,4,4,4,Yes,Yes,3,4,3,0,1,0,1,0.0,0.0,0.0,1.0,1.0
+S082,45-54,Male,Bachelor's degree,Urban,More than 20 hours,4,2,Rarely,Yes,2,3,3,3,4,4,4,3,3,Maybe,Yes,5,5,5,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S083,25-34,Female,Bachelor's degree,Suburban,10-20 hours,4,4,Often,Maybe,2,3,4,3,4,3,3,2,3,Yes,No,2,1,2,0,1,1,1,0.0,0.0,1.0,1.0,0.0
+S084,25-34,Female,Bachelor's degree,Rural,5-10 hours,2,3,Sometimes,Yes,3,2,4,2,3,2,3,2,1,No,Yes,4,4,2,1,1,0,1,0.0,1.0,0.0,1.0,0.0
+S085,45-54,Male,High school or less,Urban,5-10 hours,5,2,Sometimes,Maybe,3,3,3,2,3,3,4,1,1,No,No,2,1,1,0,1,0,0,0.0,0.0,0.0,1.0,0.0
+S086,25-34,Male,Master's degree or higher,Urban,5-10 hours,5,4,Often,Yes,4,3,4,2,2,2,2,2,3,Maybe,No,2,2,4,0,1,1,1,0.0,1.0,0.0,0.0,0.0
+S087,25-34,Female,Bachelor's degree,Urban,10-20 hours,5,3,Often,Maybe,4,3,3,4,3,3,3,4,3,No,No,3,2,2,0,1,0,0,0.0,0.0,1.0,1.0,0.0
+S088,25-34,Male,Master's degree or higher,Rural,10-20 hours,5,5,Rarely,Maybe,2,2,4,3,4,4,4,4,1,Yes,Yes,3,3,5,0,1,0,1,,,,,
+S089,18-24,Male,High school or less,Suburban,10-20 hours,3,3,Often,Yes,3,4,3,3,4,4,4,3,3,Yes,Yes,3,4,1,1,0,1,1,0.0,0.0,0.0,1.0,0.0
+S090,18-24,Female,Master's degree or higher,Suburban,5-10 hours,4,3,Rarely,Maybe,3,3,3,2,4,3,2,2,3,No,Yes,4,3,4,0,1,0,1,0.0,1.0,0.0,0.0,1.0
+S091,25-34,Male,Master's degree or higher,Urban,More than 20 hours,3,2,Rarely,Yes,4,3,4,3,3,3,3,3,2,No,No,4,3,5,0,0,0,1,0.0,1.0,0.0,0.0,0.0
+S092,35-44,Male,Bachelor's degree,Urban,Less than 5 hours,3,2,Rarely,Maybe,1,3,3,2,3,3,3,2,2,No,No,4,3,3,0,1,1,1,0.0,0.0,0.0,1.0,1.0
+S093,18-24,Female,Master's degree or higher,Urban,More than 20 hours,5,5,Always,No,2,3,3,2,3,3,4,2,3,Maybe,No,4,2,3,0,0,1,1,,,,,
+S094,25-34,Male,Bachelor's degree,Suburban,Less than 5 hours,3,3,Sometimes,Maybe,2,3,3,3,3,4,3,2,3,No,No,4,3,4,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S095,25-34,Female,Bachelor's degree,Suburban,More than 20 hours,4,2,Rarely,Yes,3,3,3,4,4,3,4,3,3,No,Yes,4,3,3,0,1,0,1,0.0,1.0,0.0,0.0,1.0
+S096,25-34,Male,Bachelor's degree,Urban,Less than 5 hours,2,3,Never,Maybe,3,3,3,2,3,3,4,1,1,No,No,3,3,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S097,55-64,Male,High school or less,Urban,5-10 hours,5,2,Rarely,Maybe,2,3,3,4,4,4,4,3,4,Yes,Yes,3,4,4,0,1,0,1,0.0,0.0,1.0,1.0,0.0
+S098,25-34,Male,Master's degree or higher,Suburban,10-20 hours,3,5,Sometimes,No,4,3,3,2,3,3,4,2,2,Yes,No,2,2,3,0,1,0,1,,,,,
+S099,35-44,Male,Master's degree or higher,Urban,10-20 hours,3,4,Often,Maybe,2,2,3,2,3,4,2,2,1,No,No,4,5,5,0,1,1,0,0.0,0.0,1.0,1.0,0.0
+S100,55-64,Female,Master's degree or higher,Suburban,5-10 hours,4,3,Sometimes,Yes,3,3,3,3,4,4,4,3,2,No,No,4,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S101,25-34,Female,Bachelor's degree,Urban,5-10 hours,3,2,Often,Yes,2,3,3,3,4,4,3,3,2,No,No,3,4,3,1,1,0,1,0.0,0.0,0.0,1.0,0.0
+S102,45-54,Male,Bachelor's degree,Suburban,10-20 hours,3,2,Rarely,Maybe,3,3,4,3,4,4,5,2,3,No,No,3,3,4,0,1,1,1,,,,,
+S103,25-34,Male,Master's degree or higher,Urban,5-10 hours,3,4,Sometimes,Yes,3,4,3,2,4,5,4,2,2,Maybe,Yes,4,4,3,0,0,0,1,0.0,0.0,0.0,1.0,1.0
+S104,18-24,Male,High school or less,Rural,10-20 hours,3,3,Sometimes,Maybe,3,3,3,3,3,4,5,4,4,No,No,3,4,3,1,1,0,1,0.0,0.0,0.0,1.0,0.0
+S105,45-54,Male,High school or less,Urban,Less than 5 hours,5,1,Rarely,Maybe,3,3,1,2,4,4,3,3,3,No,No,3,3,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S106,25-34,Female,Master's degree or higher,Urban,10-20 hours,3,4,Rarely,Yes,1,2,3,2,2,4,4,3,2,Yes,Yes,1,5,3,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S107,45-54,Female,Master's degree or higher,Urban,5-10 hours,5,3,Sometimes,Maybe,2,4,4,3,3,3,4,3,2,Yes,No,3,2,3,0,1,0,1,,,,,
+S108,35-44,Female,Master's degree or higher,Suburban,Less than 5 hours,5,3,Often,No,3,2,2,2,3,4,4,3,4,No,No,4,5,5,0,0,1,1,,,,,
+S109,25-34,Female,Bachelor's degree,Suburban,5-10 hours,2,4,Rarely,Yes,3,3,3,2,3,3,3,2,3,Maybe,Yes,4,4,4,0,1,0,1,0.0,0.0,1.0,1.0,0.0
+S110,25-34,Male,Master's degree or higher,Urban,10-20 hours,4,4,Often,Yes,3,2,2,3,2,2,4,4,3,No,No,3,3,4,0,1,0,1,1.0,1.0,0.0,0.0,0.0
+S111,18-24,Female,Bachelor's degree,Suburban,Less than 5 hours,3,3,Sometimes,Yes,3,3,4,3,4,4,3,3,3,No,No,2,4,3,1,1,0,1,1.0,0.0,0.0,1.0,0.0
+S112,35-44,Male,High school or less,Suburban,5-10 hours,3,3,Sometimes,Yes,3,2,2,3,3,3,2,2,3,Yes,Yes,3,3,4,0,1,1,1,0.0,1.0,0.0,1.0,0.0
+S113,18-24,Male,Bachelor's degree,Rural,More than 20 hours,3,2,Often,No,2,4,4,3,3,4,3,2,3,No,No,3,5,5,0,1,0,1,,,,,
+S114,25-34,Male,High school or less,Suburban,10-20 hours,5,3,Sometimes,Yes,2,2,2,3,3,4,4,3,2,Yes,No,2,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S115,25-34,Male,Master's degree or higher,Rural,10-20 hours,2,2,Sometimes,No,2,3,3,3,3,3,4,3,2,No,Yes,5,4,5,0,1,1,1,,,,,
+S116,35-44,Male,Bachelor's degree,Urban,10-20 hours,3,3,Often,Yes,2,3,4,3,3,3,4,2,2,Yes,No,3,4,4,0,1,1,0,0.0,0.0,1.0,1.0,0.0
+S117,18-24,Male,Bachelor's degree,Urban,10-20 hours,4,4,Always,Maybe,3,4,3,2,4,4,3,2,3,No,No,4,4,3,0,1,1,1,0.0,0.0,0.0,1.0,1.0
+S118,25-34,Male,Master's degree or higher,Suburban,10-20 hours,5,3,Always,Maybe,1,3,3,3,3,3,3,4,3,No,No,3,4,5,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S119,35-44,Male,Master's degree or higher,Urban,Less than 5 hours,4,3,Always,Maybe,3,4,4,2,3,3,1,2,2,Yes,Yes,3,4,4,0,1,0,0,0.0,1.0,0.0,1.0,0.0
+S120,25-34,Female,Master's degree or higher,Suburban,10-20 hours,5,3,Sometimes,No,2,2,3,4,4,3,3,4,3,No,Yes,4,3,5,0,0,0,1,,,,,
+S121,25-34,Male,Bachelor's degree,Suburban,More than 20 hours,5,4,,No,1,1,2,2,3,3,3,3,2,Maybe,No,3,3,2,0,1,0,1,,,,,
+S122,18-24,Female,Bachelor's degree,Urban,5-10 hours,3,4,Sometimes,Yes,3,3,3,3,4,3,5,2,3,Yes,No,4,5,3,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S123,35-44,Female,Master's degree or higher,Urban,5-10 hours,3,3,Sometimes,Maybe,3,2,4,3,2,3,4,4,2,No,No,4,4,5,0,1,0,1,0.0,1.0,0.0,0.0,0.0
+S124,18-24,Male,Master's degree or higher,Rural,5-10 hours,3,3,Rarely,No,3,4,4,5,3,4,4,4,2,No,No,3,4,4,0,1,1,1,,,,,
+S125,45-54,Male,Master's degree or higher,Rural,Less than 5 hours,2,2,Sometimes,Yes,2,3,3,3,3,4,3,2,3,No,Maybe,4,4,5,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S126,35-44,Female,High school or less,Urban,Less than 5 hours,3,3,Sometimes,Maybe,4,3,3,4,4,3,3,3,4,No,Yes,3,4,3,0,1,0,1,0.0,1.0,0.0,1.0,0.0
+S127,18-24,Male,Master's degree or higher,Urban,10-20 hours,3,4,Rarely,Maybe,3,3,4,4,3,3,4,3,3,No,No,4,3,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S128,35-44,Male,Master's degree or higher,Urban,Less than 5 hours,1,3,Always,No,4,3,4,3,3,3,3,3,2,No,No,5,4,4,0,1,1,1,,,,,
+S129,25-34,Male,Master's degree or higher,Suburban,5-10 hours,4,3,Sometimes,Yes,3,3,1,2,3,3,3,2,2,No,No,4,3,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S130,25-34,Female,Bachelor's degree,Suburban,10-20 hours,4,3,Sometimes,Yes,3,4,4,5,3,3,5,3,4,Yes,Yes,3,3,4,0,1,1,1,0.0,0.0,1.0,1.0,0.0
+S131,55-64,Female,Master's degree or higher,Rural,10-20 hours,3,2,Often,No,2,2,3,3,3,2,4,2,3,No,No,4,4,3,0,1,0,1,,,,,
+S132,25-34,Female,Master's degree or higher,Suburban,10-20 hours,4,3,Sometimes,Maybe,3,2,3,3,3,3,4,2,2,Yes,Yes,3,3,3,0,1,0,1,0.0,0.0,1.0,1.0,0.0
+S133,25-34,Female,Bachelor's degree,Suburban,10-20 hours,4,3,Sometimes,Maybe,3,3,3,3,4,3,4,1,2,No,No,3,3,2,0,0,1,1,0.0,0.0,0.0,1.0,0.0
+S134,25-34,Male,Bachelor's degree,Urban,10-20 hours,5,1,Sometimes,Yes,3,2,2,2,3,2,3,2,2,No,No,4,4,5,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S135,18-24,Male,Bachelor's degree,Rural,Less than 5 hours,3,1,Never,Yes,2,3,3,3,3,3,3,2,2,No,No,2,3,3,0,1,0,1,1.0,1.0,0.0,1.0,0.0
+S136,25-34,Male,Bachelor's degree,Urban,10-20 hours,2,2,Rarely,Yes,2,2,3,3,3,4,4,2,2,No,No,4,5,4,0,1,0,1,0.0,1.0,0.0,0.0,0.0
+S137,35-44,Male,High school or less,Suburban,10-20 hours,3,2,Sometimes,Yes,3,2,4,4,4,4,3,3,3,Yes,No,4,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S138,45-54,Female,Master's degree or higher,Suburban,Less than 5 hours,3,3,Sometimes,Yes,3,3,3,2,3,2,3,3,2,No,Yes,5,3,5,0,0,0,1,0.0,0.0,0.0,1.0,1.0
+S139,45-54,Female,Bachelor's degree,Urban,5-10 hours,2,4,Rarely,Yes,3,3,2,2,3,4,4,3,3,Yes,No,3,4,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S140,18-24,Male,Master's degree or higher,Suburban,10-20 hours,4,4,Often,Yes,3,3,1,2,4,5,4,4,3,Maybe,No,3,4,3,0,0,0,1,0.0,0.0,0.0,1.0,1.0
+S141,25-34,Male,Bachelor's degree,Urban,10-20 hours,3,4,Sometimes,Yes,2,3,2,2,4,4,4,3,3,Yes,No,4,5,4,0,1,1,0,0.0,0.0,0.0,1.0,0.0
+S142,35-44,Male,Bachelor's degree,Urban,More than 20 hours,5,1,Rarely,No,1,1,3,5,5,4,4,2,3,Yes,No,5,3,4,0,1,0,1,,,,,
+S143,18-24,Male,Master's degree or higher,Suburban,Less than 5 hours,3,3,Sometimes,Yes,3,2,2,2,4,3,3,4,3,Yes,Yes,4,3,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S144,25-34,Male,Master's degree or higher,Urban,5-10 hours,3,4,Often,Yes,3,3,3,2,3,4,2,2,3,No,Maybe,3,4,3,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S145,45-54,Female,Master's degree or higher,Urban,More than 20 hours,3,3,Sometimes,Maybe,3,2,2,3,2,3,3,4,2,No,Yes,3,4,3,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S146,25-34,Male,High school or less,Urban,10-20 hours,4,3,Sometimes,Maybe,2,3,3,3,3,3,3,2,2,No,No,3,3,2,0,0,0,1,0.0,0.0,0.0,1.0,0.0
+S147,25-34,Female,Bachelor's degree,Urban,Less than 5 hours,2,4,Sometimes,Yes,2,3,4,4,4,3,4,3,4,Yes,No,3,3,2,0,1,1,1,0.0,0.0,0.0,1.0,0.0
+S148,18-24,Male,Master's degree or higher,Urban,5-10 hours,4,4,Sometimes,Maybe,2,2,3,3,3,4,4,4,2,No,No,4,5,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S149,25-34,Male,Bachelor's degree,Urban,More than 20 hours,4,3,Sometimes,Maybe,3,3,4,3,3,4,4,2,3,Yes,No,2,3,4,0,1,0,1,0.0,0.0,0.0,1.0,0.0
+S150,25-34,Female,Bachelor's degree,Suburban,10-20 hours,2,3,Often,Yes,3,2,2,2,3,4,3,2,2,Yes,No,3,4,4,0,1,1,1,0.0,1.0,0.0,0.0,1.0
+S151,25-34,Female,Master's degree or higher,Urban,10-20 hours,3,2,Often,Maybe,3,3,3,2,4,4,3,3,3,No,Yes,3,3,4,0,1,0,1,0.0,0.0,0.0,1.0,1.0
+S152,25-34,Male,Bachelor's degree,Suburban,5-10 hours,2,4,Rarely,Yes,3,3,3,2,3,4,2,2,2,No,No,4,5,4,0,1,1,1,0.0,0.0,0.0,1.0,0.0

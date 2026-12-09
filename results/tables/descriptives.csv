@@ -1,0 +1,114 @@
+question,variable,level,n,percent
+1,age_group,Under 18,0,0.0000
+1,age_group,18-24,28,18.4211
+1,age_group,25-34,69,45.3947
+1,age_group,35-44,24,15.7895
+1,age_group,45-54,16,10.5263
+1,age_group,55-64,10,6.5789
+1,age_group,65 or above,5,3.2895
+2,gender,Male,88,57.8947
+2,gender,Female,64,42.1053
+2,gender,Prefer not to say,0,0.0000
+3,education,High school or less,23,15.1316
+3,education,Bachelor's degree,57,37.5000
+3,education,Master's degree or higher,72,47.3684
+5,area,Urban,86,56.5789
+5,area,Suburban,53,34.8684
+5,area,Rural,13,8.5526
+6,watch_hours,Less than 5 hours,28,18.4211
+6,watch_hours,5-10 hours,42,27.6316
+6,watch_hours,10-20 hours,62,40.7895
+6,watch_hours,More than 20 hours,20,13.1579
+7,media,Television shows,14,9.2105
+7,media,Streaming services,121,79.6053
+7,media,Movies,55,36.1842
+7,media,Social media platforms,139,91.4474
+8,social_media_freq,1,3,1.9737
+8,social_media_freq,2,19,12.5000
+8,social_media_freq,3,54,35.5263
+8,social_media_freq,4,39,25.6579
+8,social_media_freq,5,37,24.3421
+9,health_engagement,1,4,2.6316
+9,health_engagement,2,32,21.0526
+9,health_engagement,3,73,48.0263
+9,health_engagement,4,36,23.6842
+9,health_engagement,5,7,4.6053
+10,health_recall,Never,3,1.9868
+10,health_recall,Rarely,34,22.5166
+10,health_recall,Sometimes,70,46.3576
+10,health_recall,Often,36,23.8411
+10,health_recall,Always,8,5.2980
+11,dh_encountered,Yes,81,53.2895
+11,dh_encountered,No,23,15.1316
+11,dh_encountered,Maybe,48,31.5789
+12,dh_platform,Television shows,11,8.8000
+12,dh_platform,Streaming series,26,20.8000
+12,dh_platform,Movies,12,9.6000
+12,dh_platform,Social media posts,108,86.4000
+12,dh_platform,Online documentaries,23,18.4000
+13,dh_frequency,1,7,4.6053
+13,dh_frequency,2,39,25.6579
+13,dh_frequency,3,90,59.2105
+13,dh_frequency,4,16,10.5263
+13,dh_frequency,5,0,0.0000
+14,dh_prominence,1,4,2.6846
+14,dh_prominence,2,44,29.5302
+14,dh_prominence,3,81,54.3624
+14,dh_prominence,4,19,12.7517
+14,dh_prominence,5,1,0.6711
+15,dh_quality,1,6,3.9474
+15,dh_quality,2,27,17.7632
+15,dh_quality,3,74,48.6842
+15,dh_quality,4,45,29.6053
+15,dh_quality,5,0,0.0000
+16,credible,1,2,1.3158
+16,credible,2,51,33.5526
+16,credible,3,80,52.6316
+16,credible,4,16,10.5263
+16,credible,5,3,1.9737
+17,informative,1,1,0.6579
+17,informative,2,14,9.2105
+17,informative,3,71,46.7105
+17,informative,4,65,42.7632
+17,informative,5,1,0.6579
+18,understanding,1,1,0.6579
+18,understanding,2,11,7.2368
+18,understanding,3,61,40.1316
+18,understanding,4,71,46.7105
+18,understanding,5,8,5.2632
+19,engaging,1,3,1.9737
+19,engaging,2,13,8.5526
+19,engaging,3,57,37.5000
+19,engaging,4,69,45.3947
+19,engaging,5,10,6.5789
+20,trust,1,6,3.9474
+20,trust,2,70,46.0526
+20,trust,3,48,31.5789
+20,trust,4,28,18.4211
+20,trust,5,0,0.0000
+21,balanced,1,10,6.5789
+21,balanced,2,61,40.1316
+21,balanced,3,66,43.4211
+21,balanced,4,14,9.2105
+21,balanced,5,1,0.6579
+22,sought_info,Yes,45,29.6053
+22,sought_info,No,95,62.5000
+22,sought_info,Maybe,12,7.8947
+23,used_service,Yes,38,25.0000
+23,used_service,No,106,69.7368
+23,used_service,Maybe,8,5.2632
+24,future_use,1,5,3.2895
+24,future_use,2,15,9.8684
+24,future_use,3,62,40.7895
+24,future_use,4,59,38.8158
+24,future_use,5,11,7.2368
+25,awareness,1,4,2.6316
+25,awareness,2,14,9.2105
+25,awareness,3,47,30.9211
+25,awareness,4,67,44.0789
+25,awareness,5,20,13.1579
+26,discuss_provider,1,5,3.2895
+26,discuss_provider,2,11,7.2368
+26,discuss_provider,3,46,30.2632
+26,discuss_provider,4,61,40.1316
+26,discuss_provider,5,29,19.0789

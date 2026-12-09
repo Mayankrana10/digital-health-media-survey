@@ -1,0 +1,7 @@
+factor,outcome,chi2,dof,p,cramers_v,min_expected,cells_expected_below_5,p_holm
+education,high_intent,3.0878,2,0.2136,0.1425,10.5921,0,1.0000
+area,high_intent,0.9324,2,0.6274,0.0783,5.9868,0,1.0000
+gender,high_intent,0.2359,1,0.6272,0.0394,29.4737,0,1.0000
+dh_encountered,high_intent,2.1217,2,0.3462,0.1181,10.5921,0,1.0000
+sought_info,high_intent,0.9533,2,0.6209,0.0792,5.5263,0,1.0000
+used_service,high_intent,3.0493,2,0.2177,0.1416,3.6842,2,1.0000

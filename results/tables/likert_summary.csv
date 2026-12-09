@@ -1,0 +1,15 @@
+question,variable,n,median,mean,sd,pct_agree_4_5,pct_disagree_1_2,text
+8,social_media_freq,152,3.5000,3.5789,1.0518,50.0000,14.4737,How frequently do you use social media platforms?
+9,health_engagement,152,3.0000,3.0658,0.8587,28.2895,23.6842,How engaged are you with entertainment content that includes health-related topics?
+13,dh_frequency,152,3.0000,2.7566,0.7000,10.5263,30.2632,How frequently do you encounter digital healthcare content?
+14,dh_prominence,149,3.0000,2.7919,0.7192,13.4228,32.2148,How prominent is the digital healthcare content in the media you consume?
+15,dh_quality,152,3.0000,3.0395,0.7964,29.6053,21.7105,Overall quality of digital healthcare information presented
+16,credible,152,3.0000,2.7829,0.7271,12.5000,34.8684,I find digital healthcare content in entertainment media to be credible.
+17,informative,152,3.0000,3.3355,0.6803,43.4211,9.8684,The digital healthcare content I see in entertainment media is informative.
+18,understanding,152,4.0000,3.4868,0.7368,51.9737,7.8947,The portrayal of digital healthcare topics enhances my understanding of these services.
+19,engaging,152,4.0000,3.4605,0.8209,51.9737,10.5263,The inclusion of digital healthcare content makes entertainment media more engaging for me.
+20,trust,152,2.5000,2.6447,0.8252,18.4211,50.0000,I trust the sources of digital healthcare information presented in entertainment media.
+21,balanced,152,3.0000,2.5724,0.7772,9.8684,46.7105,The digital healthcare content I encounter is balanced and free from bias.
+24,future_use,152,3.0000,3.3684,0.8816,46.0526,13.1579,I am more likely to use digital healthcare services in the future because of this content.
+25,awareness,152,4.0000,3.5592,0.9260,57.2368,11.8421,My awareness of digital healthcare services has increased as a result.
+26,discuss_provider,152,4.0000,3.6447,0.9793,59.2105,10.5263,I am more willing to discuss digital healthcare options with my provider.
