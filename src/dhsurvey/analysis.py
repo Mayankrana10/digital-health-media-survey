@@ -29,8 +29,7 @@ import pandas as pd
 from scipy import stats as sps
 
 from . import codebook as cb
-from . import plots
-from . import stats
+from . import plots, stats
 
 MIN_GROUP = 5  # groups smaller than this are left out of ANOVA
 
