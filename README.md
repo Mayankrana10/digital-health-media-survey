@@ -90,6 +90,6 @@ If you use this code, please cite it via [CITATION.cff](CITATION.cff).
 
 ## Author
 
-Mayank Rana, M.Sc. Digital Health. Looking for a PhD position in digital
-health, health communication or health data science.
+Mayank Rana, M.Sc. Digital Health. Looking for QA and test automation roles,
+ideally in digital health.
 [LinkedIn](https://www.linkedin.com/in/mayank-rana-803892187/)
